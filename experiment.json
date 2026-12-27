@@ -1,0 +1,9 @@
+{
+  "robot": "d1h",
+  "terrain": "flat",
+  "method": "baseline",
+  "seed": 42,
+  "envs": 256,
+  "iterations": 500,
+  "save_every": 50
+}
