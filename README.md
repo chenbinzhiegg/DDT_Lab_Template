@@ -11,6 +11,7 @@
 | 选机型、地形、训练轮数和随机种子 | 新项目的 [experiment.json](experiment.json) |
 | 试论文里的方法 | 复制 [baseline.py](methods/baseline.py)，参考 [仅改初始学习率的例子](methods/low_lr.py) |
 | 记一次实验 | 复制 [实验记录](experiments/TEMPLATE.md)，最新进度写进 [STATUS.md](STATUS.md) |
+| 切换任务 | 先将旧任务追加到[历史任务](docs/task-history.md)，再更新 [STATUS.md](STATUS.md) |
 | 从 Mac 换到 Linux，训练、评估或续训 | [操作手册](docs/run.md) |
 
 ## 手动用，先做这三步
